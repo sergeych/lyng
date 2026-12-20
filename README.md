@@ -260,3 +260,9 @@ All of this is documented on the [language site](https://lynglang.com) and local
 
 
 [parallelism]: docs/parallelism.md
+
+## Project license
+
+Original project material is licensed under the [No Claude Public License 1.0](LICENSE).
+Section 10 excludes Anthropic and related parties. Third-party material
+retains its own terms. See [the original notices](LICENSES/Apache-2.0.txt).
